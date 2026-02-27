@@ -1,0 +1,42 @@
+.card{
+    width: auto;
+    height: auto;
+    background-color: #b5b6a1;
+    border-radius: 10px;
+    box-shadow: 2 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 20px;
+    width: 600px;
+}
+.card .card-img{
+    width: auto;
+    height: 60%;
+    display: flex;
+    align-items: left;
+    border: 7px solid #b52538;
+    border-radius: 10px;
+
+}
+.card img{
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+}
+.info{
+    text-align: center;
+    color: black;
+    border: 5px solid #b56e6d;
+    padding: 10%;
+}
+
+h2{
+    font-size: 40px;
+    font-family: monospace;
+}
+
+p{
+    font-size: 20px;
+    font-family: monospace;
+}
